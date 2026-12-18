@@ -1,0 +1,7 @@
+# code,title,slot(-1 = not scheduled)
+CS222,Data Structures & Algorithms,1
+MT224,Linear Algebra,1
+CS232,Database Systems,2
+HM211,Technical Writing,0
+EE212,Digital Logic Design,2
+CS240,Operating Systems,2

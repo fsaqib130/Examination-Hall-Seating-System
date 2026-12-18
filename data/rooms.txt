@@ -1,0 +1,6 @@
+# id,rows,cols,block
+LH-1,8,8,A
+R-201,6,8,B
+R-101,5,6,A
+R-102,5,6,A
+GS-CHUPPA123,10,10,4
