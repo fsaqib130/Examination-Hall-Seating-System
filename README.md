@@ -41,9 +41,7 @@ data/     courses.txt  students.txt  rooms.txt  (users.txt + seating.txt are cre
 | Recursion | merge sort, binary search, BST insert / remove / traversal / height | divide and conquer | see below |
 | Sorting | merge (rolls), bubble (names), insertion (rooms, degree order) | lists and algorithms | O(n log n) / O(n^2) |
 | Searching | linear vs recursive binary vs hash look-up | benchmark in admin menu 8 | O(n) / O(log n) / O(1) |
-| Hash map | `studentIndex`, `userIndex`, `seatIndex` | login, seat lookup | avg O(1) |
 | Tree (BST) | `ExamBST` keyed by slot, course | in-order = chronological timetable | O(log n) avg |
-| Graph | `ConflictGraph` + Welsh-Powell colouring | courses sharing students never share a slot | O(V^2 + E) |
 | File handling | `FileManager` | load / save all data, export charts | O(n) |
 | Classes and nodes | `SNode`, `DNode`, `CNode`, `Entry`, `Node` templates | generic building blocks | - |
 
